@@ -1,0 +1,174 @@
+/* General Styles */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header{
+    background: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1{
+    font-size: 40px;
+}
+
+header p{
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* Sections */
+section{
+    background: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+section h2{
+    color: #0077b6;
+    margin-bottom: 15px;
+}
+
+section p,
+section li{
+    font-size: 18px;
+}
+
+/* Skills List */
+ul{
+    margin-left: 20px;
+}
+
+/* Footer */
+footer{
+    background: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+/* Navigation Bar */
+nav{
+    background-color: #023e8a;
+    padding: 15px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li{
+    margin: 0 20px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: yellow;
+}
+/* Profile Image */
+.profile-img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:5px solid white;
+    margin-bottom:20px;
+    object-fit:cover;
+}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    background:#ff9800;
+    color:white;
+    padding:12px 20px;
+    margin:10px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#e68900;
+}
+/* Skill Bars */
+.skill-bar{
+    width:100%;
+    background:#ddd;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.skill-bar div{
+    color:white;
+    padding:10px;
+    border-radius:20px;
+    text-align:right;
+    font-weight:bold;
+}
+
+.html{
+    width:90%;
+    background:#e44d26;
+}
+
+.css{
+    width:85%;
+    background:#264de4;
+}
+
+.js{
+    width:75%;
+    background:#f7df1e;
+    color:black;
+}
+
+.python{
+    width:80%;
+    background:#3776ab;
+}
+/* Contact Form */
+form{
+    width:100%;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-top:5px;
+    font-size:16px;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.9;
+}
